@@ -7,25 +7,31 @@ repo_name: okw-examples
 theme:
   name: material
   language: en
+  font: false  # self-hosted fonts, see docs/assets/okw.css
   palette:
     - scheme: default
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Dark mode
     - scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Light mode
   features:
+    - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
     - navigation.expand
     - navigation.top
-    - toc.integrate
+    - toc.follow
     - content.code.copy
+
+extra_css:
+  - assets/okw.css
 
 markdown_extensions:
   - admonition
@@ -61,8 +67,11 @@ plugins:
           site_name: OKW4Robot Handbuch
           site_description: Benutzerhandbuch für das OKW4Robot Keyword-Framework
           nav_translations:
-            Home: Startseite
-            Basics: Grundlagen
+            Manual: Handbuch
+            Mindset: Denkweise
+            Execution: Ausführung
+            Libraries: Bibliotheken
+            Shooting Script: Drehbuch
             Why Not Page Object Model?: Warum kein Page Object Model?
             GUI Objects: GUI-Objekte
             YAML Locators: YAML-Locator
@@ -70,6 +79,11 @@ plugins:
             Idempotency: Idempotenz
             Testability: Testbarkeit
             Tokens and Match Modes: Tokens und Match Modes
+            Patterns: Muster
+            Overview: Übersicht
+            Business Name Instead of Technical ID: Fachname statt Technik-ID
+            Repeating Structure: Wiederholende Struktur
+            Memorize and Reuse: Merken und wiederverwenden
             GUI Libraries: GUI-Bibliotheken
             Getting Started: Einstieg
             Repeating Structures: Wiederholende Strukturen
@@ -82,39 +96,49 @@ plugins:
             Combining Libraries: Bibliotheken kombinieren
             End-to-End Example: End-to-End-Beispiel
 
+# Top level = tabs. Files keep their paths so that existing URLs stay valid.
 nav:
-  - Home: index.md
-  - Basics:
+  - Manual: index.md
+  - Mindset:
     - Signal vs. NOISE: grundlagen/signal-vs-noise.md
+    - Shooting Script: grundlagen/drehbuch.md
     - Strong Signal: grundlagen/strong-signal.md
     - Autonomous Test Cases: grundlagen/autonome-testfaelle.md
     - Why Not Page Object Model?: grundlagen/warum-kein-pom.md
+    - Idempotency: grundlagen/idempotenz.md
+  - Syntax:
     - Keywords: grundlagen/keywords.md
     - GUI Objects: grundlagen/gui-objekte.md
     - YAML Locators: grundlagen/yaml-locator.md
-    - Idempotency: grundlagen/idempotenz.md
-    - Testability: grundlagen/testbarkeit.md
     - Tokens and Match Modes: grundlagen/tokens-und-match-modes.md
     - SetContext: grundlagen/setcontext.md
-  - GUI Libraries:
-    - Web Selenium:
-      - Getting Started: gui/web-selenium/index.md
-      - Repeating Structures: gui/web-selenium/setcontext.md
-      - Shadow DOM and iFrames: gui/web-selenium/shadow-dom-iframe.md
-      - Drag & Drop: gui/web-selenium/drag-and-drop.md
-      - Tables: gui/web-selenium/tabellen.md
-      - Hover: gui/web-selenium/hover.md
-      - Reference: gui/web-selenium/referenz.md
-    - Java RemoteSwing: gui/java-remoteswing.md
-    - SAP GUI: gui/sap-gui.md
-  - Environment Libraries:
-    - Docker: umgebungen/docker.md
-    - Proxmox: umgebungen/proxmox.md
-  - Special Libraries:
-    - REST API: spezial/rest-api.md
-    - SSH: spezial/ssh.md
-    - Kafka: spezial/kafka.md
-  - Interplay:
-    - Combining Libraries: zusammenspiel/kombinieren.md
-    - End-to-End Example: zusammenspiel/end-to-end.md
+    - Patterns:
+      - Overview: muster/index.md
+      - Business Name Instead of Technical ID: muster/fachname-statt-technik-id.md
+      - Repeating Structure: muster/wiederholende-struktur.md
+      - Memorize and Reuse: muster/merken-und-wiederverwenden.md
+  - Execution:
+    - Testability: grundlagen/testbarkeit.md
     - CI/CD Pipeline: zusammenspiel/ci-cd.md
+  - Libraries:
+    - GUI Libraries:
+      - Web Selenium:
+        - Getting Started: gui/web-selenium/index.md
+        - Repeating Structures: gui/web-selenium/setcontext.md
+        - Shadow DOM and iFrames: gui/web-selenium/shadow-dom-iframe.md
+        - Drag & Drop: gui/web-selenium/drag-and-drop.md
+        - Tables: gui/web-selenium/tabellen.md
+        - Hover: gui/web-selenium/hover.md
+        - Reference: gui/web-selenium/referenz.md
+      - Java RemoteSwing: gui/java-remoteswing.md
+      - SAP GUI: gui/sap-gui.md
+    - Environment Libraries:
+      - Docker: umgebungen/docker.md
+      - Proxmox: umgebungen/proxmox.md
+    - Special Libraries:
+      - REST API: spezial/rest-api.md
+      - SSH: spezial/ssh.md
+      - Kafka: spezial/kafka.md
+    - Interplay:
+      - Combining Libraries: zusammenspiel/kombinieren.md
+      - End-to-End Example: zusammenspiel/end-to-end.md

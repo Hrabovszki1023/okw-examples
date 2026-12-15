@@ -1,5 +1,5 @@
 ---
-source_hash: 95d43bb3f533
+source_hash: 53c06300dbfc
 ---
 
 # OKW4Robot Manual
@@ -19,11 +19,10 @@ running tests with `robot` are assumed.
 
 | Chapter | Content |
 |---|---|
-| **Basics** | The OKW philosophy, keywords, YAML locators, tokens |
-| **GUI Libraries** | Web Selenium, Java Swing, SAP GUI — step by step |
-| **Environment Libraries** | Docker and Proxmox: provision test environments automatically |
-| **Special Libraries** | REST API, SSH, Kafka — tests beyond the GUI |
-| **Interplay** | How all libraries work together in an end-to-end test |
+| **Mindset** | Why OKW: Signal vs. NOISE, strong and autonomous test cases, idempotency |
+| **Syntax** | Keywords, GUI objects, YAML locators, tokens, SetContext, patterns |
+| **Execution** | Testability and synchronization, CI/CD pipeline |
+| **Libraries** | Web, Java Swing, SAP GUI, Docker, Proxmox, REST, SSH, Kafka and how they work together |
 
 ## Quick Start
 

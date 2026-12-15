@@ -15,11 +15,10 @@ oder die Ausführung mit `robot` werden vorausgesetzt.
 
 | Kapitel | Inhalt |
 |---|---|
-| **Grundlagen** | Die OKW-Philosophie, Keywords, YAML-Locator, Tokens |
-| **GUI-Bibliotheken** | Web Selenium, Java Swing, SAP GUI — Schritt für Schritt |
-| **Umgebungs-Bibliotheken** | Docker und Proxmox: Testumgebungen automatisiert bereitstellen |
-| **Spezial-Bibliotheken** | REST API, SSH, Kafka — Tests jenseits der GUI |
-| **Zusammenspiel** | Wie alle Bibliotheken in einem End-to-End-Test zusammenwirken |
+| **Denkweise** | Warum OKW: Signal vs. NOISE, starke und autonome Testfälle, Idempotenz |
+| **Syntax** | Keywords, GUI-Objekte, YAML-Locator, Tokens, SetContext, Muster |
+| **Ausführung** | Testbarkeit und Synchronisation, CI/CD-Pipeline |
+| **Bibliotheken** | Web, Java Swing, SAP GUI, Docker, Proxmox, REST, SSH, Kafka und ihr Zusammenspiel |
 
 ## Schnellstart
 
